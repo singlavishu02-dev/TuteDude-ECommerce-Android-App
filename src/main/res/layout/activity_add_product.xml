@@ -1,0 +1,73 @@
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add New Product"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#673AB7"
+            android:padding="10dp" />
+
+        <EditText
+            android:id="@+id/etProductName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Product Name"
+            android:inputType="text"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/etProductDescription"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:hint="Product Description"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:layout_marginTop="10dp" />
+
+        <EditText
+            android:id="@+id/etProductPrice"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Product Price"
+            android:inputType="numberDecimal"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/btnSelectImages"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SELECT PRODUCT IMAGES"
+            android:backgroundTint="#673AB7"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/tvImageCount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Minimum 3 images required"
+            android:textSize="15sp"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/btnSaveProduct"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="ADD PRODUCT"
+            android:backgroundTint="#673AB7"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

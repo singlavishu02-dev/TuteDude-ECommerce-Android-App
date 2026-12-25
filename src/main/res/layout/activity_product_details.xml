@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Details"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#673AB7"
+            android:padding="10dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/detailsImagesContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/detailsProductName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailsProductPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Price"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#673AB7"
+            android:padding="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailsProductDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product description"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:padding="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seller Information"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#222222"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailsUploaderName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seller Name"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:padding="10dp" />
+
+        <TextView
+            android:id="@+id/detailsUploaderEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Seller Email"
+            android:textSize="16sp"
+            android:textColor="#555555"
+            android:padding="10dp" />
+
+        <Button
+            android:id="@+id/detailsFavoriteButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="ADD TO FAVORITES ❤️"
+            android:backgroundTint="#E91E63"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
